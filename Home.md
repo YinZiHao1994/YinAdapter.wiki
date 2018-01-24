@@ -1,6 +1,6 @@
 # 使用指南
 
-* BaseAdapter&lt;T&gt;  
+## BaseAdapter&lt;T&gt;  
 适用于只有一种 ItemViewType 的列表。其中泛型 T 表示数据源的类型。  
 
 ```
@@ -27,7 +27,7 @@
 ```
   
 
-* CommonAdapter&lt;T&gt;  
+## CommonAdapter&lt;T&gt;  
 适用于有超过一种 ItemViewType 的列表（例如聊天列表分我的和对方的）。  
 
 ```
@@ -103,7 +103,7 @@
 CommonAdapter 需要你自己拼装出 DataType 的列表在抽象方法中实现返回。  
 注意每个 DataType 中的 isMatching() 方法需要判断数据源是否应该属于当前的 DataType，并且注意唯一性，如果一个数据即匹配一种 DataType 又匹配了另一种 DataType，则会抛出异常。  
   
-* LoadMoreWrapperAdapter<PersonBean>&lt;T&gt;  
+## LoadMoreWrapperAdapter<PersonBean>&lt;T&gt;  
 当需要上拉列表加载更多功能时，只需要使用装饰者模式在原来的 adapter 上装饰 LoadMoreWrapperAdapter 作为新的 adapter 既可。  
 ```
 LoadMoreWrapperAdapter<PersonBean> loadMoreWrapperAdapter = new LoadMoreWrapperAdapter<>(adapter);
